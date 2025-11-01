@@ -47,4 +47,4 @@ Se abrirá una ventana con el modelo dibujado en wireframe.
 Notas: es un rasterizador por CPU usando `minifb` para la ventana; no usa GPU. Las normales/UVs del OBJ se leen pero no se usan aún para sombreado.
 
 ## Imagen de renderizado
-![alt text](image.png)
+<img width="789" height="705" alt="Captura de pantalla 2025-10-31 183323" src="https://github.com/user-attachments/assets/5930297d-84d5-423b-bb68-8af856dc020a" />
